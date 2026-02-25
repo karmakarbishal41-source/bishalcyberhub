@@ -1,0 +1,64 @@
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#05070d;
+color:white;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:15px 30px;
+background:rgba(0,0,0,0.5);
+border-bottom:1px solid rgba(0,255,200,0.2);
+}
+
+.logo{
+font-family:'Orbitron';
+color:#00ffd5;
+}
+
+.hero{
+text-align:center;
+padding:60px;
+}
+
+.hero h1{
+color:#00ffd5;
+font-family:'Orbitron';
+}
+
+.lab{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+padding:40px;
+}
+
+.box{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(0,255,200,0.2);
+padding:20px;
+border-radius:10px;
+width:260px;
+}
+
+code{
+background:black;
+padding:10px;
+display:block;
+margin-top:10px;
+color:#00ffd5;
+}
+
+.practice{
+text-align:center;
+padding:40px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+border-top:1px solid rgba(0,255,200,0.2);
+}
